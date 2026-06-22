@@ -1,0 +1,31 @@
+/*
+ * index.css — Estilos globales mínimos.
+ * MUI (con CssBaseline) ya normaliza la mayoría de estilos,
+ * aquí solo definimos detalles generales del documento.
+ */
+:root {
+  font-family: 'Roboto', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* La app ocupa todo el alto para poder fijar el footer abajo */
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+}
